@@ -1,43 +1,27 @@
-🏆 YetGim Final Project – Database Management System
+# 🏆 **YETGİM Final Project – Spor Veritabanı Uygulaması**
 
-Bu proje, YetGim eğitim programı kapsamında geliştirilmiş kapsamlı bir veritabanı yönetim sistemi projesidir.
-Spor kulüpleri, oyuncular, koçlar, ligler, sponsorluklar ve branşlar gibi birçok yapıyı içeren ilişkisel bir veri modeli tasarlanmış ve SQL ile uygulaması gerçekleştirilmiştir.
+Bu proje, Yetgim eğitim programı kapsamında geliştirilmiş kapsamlı bir veritabanı yönetim sistemi uygulamasıdır.
+Çalışmada; spor kulüpleri, oyuncular, koçlar, ligler, sponsorluklar ve branş yapıları gibi birçok bileşeni kapsayan ilişkisel bir veritabanı modeli oluşturulmuş ve gerçek senaryolara uygun SQL işlemleri uygulanmıştır.
 
-📌 Proje İçeriği
+---
 
-Projede aşağıdaki yapı ve işlemler yer almaktadır:
+## 📌 Proje Özeti
+- İlişkisel veritabanı tasarımı  
+- Birçok tablo ve ilişkisel yapı  
+- Ara tablolar ile many-to-many ilişkiler  
+- Fonksiyon ve trigger kullanımı  
+- Örnek veri sorguları  
+- DrawSQL ile oluşturulmuş şema diyagramı  
 
-🔹 Veritabanı Modeli
+---
 
-Takımlar, oyuncular, koçlar, ligler, sponsorluklar, branşlar ve ülkeler için tablolar
 
-One-to-many ve many-to-many ilişkiler
+## 🎯 Amaç
+Bu proje, SQL üzerinde ilişkisel yapı kurmayı, fonksiyon ve trigger oluşturmayı, gerçek bir senaryoya uygun veri modeli geliştirmeyi amaçlar.
 
-Ara tablo kullanımları (team_leagues, teams_branches, players_positions vb.)
 
-Diyagram: DrawSQL üzerinde hazırlanmış şema
+## 📌 Veritabanı Diyagramı
 
-🔹 SQL Uygulamaları
+Aşağıda projenin DrawSQL üzerinde oluşturulmuş veritabanı şeması bulunmaktadır:
 
-Tüm tablo oluşturma komutları (DDL)
-
-Veri ekleme, güncelleme ve silme işlemleri (DML)
-
-İlişkisel sorgular (JOIN, GROUP BY, HAVING, subquery)
-
-Fonksiyonlar (FUNCTION)
-
-Trigger yapıları
-
-Gelişmiş analiz sorguları
-
-🔹 İş Mantığı & Veri Bütünlüğü
-
-Fonksiyonlar ve triggerlar, sistemdeki işlemlerin otomatik yönetilmesini ve veri bütünlüğünün korunmasını sağlar.
-Örnek olarak:
-
-Belirli durum değişikliklerinde otomatik veri güncelleme
-
-Pozisyon, takım, lig ve sponsorluk ilişkilerinin kontrolü
-
-İş kurallarının veritabanı seviyesinde uygulanması
+![Database Diagram](WhatsApp%20Image%202025-11-12%20at%2015.20.59.jpeg)
